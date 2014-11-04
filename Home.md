@@ -2,9 +2,10 @@ This Wiki contains procedural documentation for the Girls of Steel programmers f
 
 ## Available documents:
 
-1. Programming environment set up process
+* [[Programming Environment Set Up]]
 
-> Includes references to FIRST documents plus extra steps specific to our team.
+    Includes references to FIRST documents plus extra steps specific to our team.
 
-2. Making and sharing changes to the code
+* [[Making and Sharing Code Changes]]
 
+    How to update code in an existing project and share it with the team.
