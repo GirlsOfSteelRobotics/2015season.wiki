@@ -6,6 +6,10 @@ This Wiki contains procedural documentation for the Girls of Steel programmers f
 
     Includes references to FIRST documents plus extra steps specific to our team.
 
+* [[Troubleshooting Build Problems]]
+
+    Solving problems with building projects.
+
 * [[Making and Sharing Code Changes]]
 
     How to update code in an existing project and share it with the team.
