@@ -13,3 +13,5 @@ This Wiki contains procedural documentation for the Girls of Steel programmers f
 * [[Making and Sharing Code Changes]]
 
     How to update code in an existing project and share it with the team.
+* [[How to write commit messages]]
+
