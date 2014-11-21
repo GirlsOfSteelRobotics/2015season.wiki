@@ -1,6 +1,9 @@
+On the programming team, it is very important to make sure that others know what changes you made every time you commit the code.  So, make sure to use detailed commit messages, such as the one below. :)
+
 **Template**
 
 (Name) made changes to (edited class name) to complete (tasks).  The next step of action for this is to (next tasks).
+
 
 **Example**
 
