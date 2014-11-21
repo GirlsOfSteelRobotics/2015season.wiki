@@ -10,7 +10,13 @@ This Wiki contains procedural documentation for the Girls of Steel programmers f
 
     Solving problems with building projects.
 
-## Commit Messages / Comments
+## FRC Programming Help:
+
+* [[Basics of FRC Commands]]
+
+    Help with writing commands.
+
+## Commit Messages / Comments Help:
 
 * [[How to Write Commit Messages]]
 
