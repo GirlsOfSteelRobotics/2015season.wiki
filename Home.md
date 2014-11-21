@@ -2,15 +2,15 @@ This Wiki contains procedural documentation for the Girls of Steel programmers f
 
 ## Available documents:
 
-* [[**Programming Environment Set Up**]]
+* [[Programming Environment Set Up]]
 
     Includes references to FIRST documents plus extra steps specific to our team.
 
-* [[**Troubleshooting Build Problems**]]
+* [[Troubleshooting Build Problems]]
 
     Solving problems with building projects.
 
-* [[**How to Write Commit Messages**]]
+* [[How to Write Commit Messages]]
 
     The information needed when committing code.
 
