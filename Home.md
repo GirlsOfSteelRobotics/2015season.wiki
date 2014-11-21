@@ -12,9 +12,7 @@ This Wiki contains procedural documentation for the Girls of Steel programmers f
 
 ## FRC Programming Help:
 
-* [[Basics of FRC Commands]]
-
-[Help with programming commands](https://dl.dropboxusercontent.com/u/168798070/BasicsofFRCCommands.pdf)
+* [Basics of FRC Commands](https://dl.dropboxusercontent.com/u/168798070/BasicsofFRCCommands.pdf)
 
 ## Commit Messages / Comments Help:
 
