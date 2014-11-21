@@ -4,11 +4,11 @@ This Wiki contains procedural documentation for the Girls of Steel programmers f
 
 * [[Programming Environment Set Up]]
 
-    Includes references to FIRST documents plus extra steps specific to our team.
+    _Includes references to FIRST documents plus extra steps specific to our team._
 
 * [[Troubleshooting Build Problems]]
 
-    Solving problems with building projects.
+    _Solving problems with building projects._
 
 ## FRC Programming Help:
 
