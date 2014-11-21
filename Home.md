@@ -1,14 +1,14 @@
-This Wiki contains procedural documentation for the Girls of Steel programmers for the 2015 FRC season.
+_This Wiki contains procedural documentation for the Girls of Steel programmers for the 2015 FRC season._
 
 ## Eclipse Help:
 
 * [[Programming Environment Set Up]]
 
-    _Includes references to FIRST documents plus extra steps specific to our team._
+    Includes references to FIRST documents plus extra steps specific to our team.
 
 * [[Troubleshooting Build Problems]]
 
-    _Solving problems with building projects._
+    Solving problems with building projects.
 
 ## FRC Programming Help:
 
