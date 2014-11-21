@@ -14,6 +14,8 @@ This Wiki contains procedural documentation for the Girls of Steel programmers f
 
 * [Basics of FRC Commands](https://dl.dropboxusercontent.com/u/168798070/BasicsofFRCCommands.pdf)
 
+    Help with programming commands.
+
 ## Commit Messages / Comments Help:
 
 * [[How to Write Commit Messages]]
