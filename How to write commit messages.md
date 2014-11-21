@@ -1,4 +1,5 @@
-On the programming team, it is very important to make sure that others know what changes you made every time you commit the code.  So, make sure to use detailed commit messages, such as the one below. :)
+_On the programming team, it is very important to make sure that others know what changes you made every time you commit the code.  So, make sure to use detailed commit messages, such as the one below. :)_
+
 
 **Template**
 
