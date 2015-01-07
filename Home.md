@@ -24,3 +24,9 @@ _This Wiki contains procedural documentation for the Girls of Steel programmers 
 
 ## Git from Eclipse
 * [Handy git flow chart](https://github.com/GirlsOfSteelRobotics/GitPlaytime/blob/master/LearningGit/git-flowchart.png)
+
+### [[What's going on with git?]]
+
+
+
+(more to come on merging, the history, undoing commits, etc, etc, in a bit.)
