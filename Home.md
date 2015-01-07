@@ -22,3 +22,5 @@ _This Wiki contains procedural documentation for the Girls of Steel programmers 
 
     The information needed when committing code.
 
+* [[Handy git flow chart]]
+    See here: (https://github.com/GirlsOfSteelRobotics/GitPlaytime/blob/master/LearningGit/git-flowchart.png)
