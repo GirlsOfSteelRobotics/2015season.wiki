@@ -22,11 +22,14 @@ _This Wiki contains procedural documentation for the Girls of Steel programmers 
 
     The information needed when committing code.
 
-## Git from Eclipse
+## Git 
 * [Handy git flow chart](https://github.com/GirlsOfSteelRobotics/GitPlaytime/blob/master/LearningGit/git-flowchart.png)
 
-### [[What's going on with git?]]
+    How to use git from Eclipse.
 
+* [[What's going on with git?]]
+
+    What's the story with all those magic keywords?
 
 
 (more to come on merging, the history, undoing commits, etc, etc, in a bit.)
