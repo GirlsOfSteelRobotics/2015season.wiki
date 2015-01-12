@@ -52,6 +52,11 @@ Joseph Jackson
 
 The above process created a "git" folder in your home directory, with a "2015season" folder under it. Each of the projects that were imported exist as a folder under the "2015season" folder.
 
+## [OUT OF DATE] Enable access to Javadocs
+1. Old docs: <http://wpilib.screenstepslive.com/s/3120/m/7885/l/94594-accessing-and-using-the-javadocs>
+1. WPI now has an official location to host the JavaDocs: <http://first.wpi.edu/FRC/roborio/release/docs/java/>
+1. Still need to clean up this section with specific instructions
+
 # Fix any Build Path Errors
 
 You might get a warning for each project saying that "the project cannot be built until build path errors are corrected." The specific error, shown further down, is that the "networktables" and "wpilib" classpath variables weren't set. Follow these steps to define them which will fix all the build errors.
@@ -88,9 +93,6 @@ Command cannot be resolved to a type`
  1. Select Delete from the pop-up menu
  1. IMPORTANT: enable the "Delete project contents on disk" option to clean up the unneeded files
  1. Click OK
-
-## [OUT OF DATE] Enable access to Javadocs
-  <http://wpilib.screenstepslive.com/s/3120/m/7885/l/94594-accessing-and-using-the-javadocs>
 
 ## Move this to a procedural document:
 
