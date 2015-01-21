@@ -10,6 +10,10 @@ _This Wiki contains procedural documentation for the Girls of Steel programmers 
 
     Solving problems with building projects.
 
+* [[Debug mode]]
+
+    Using debug mode in Eclipse to debug (especially robot problems, but really anything).
+
 ## FRC Programming Help:
 
 * [Basics of FRC Commands](https://dl.dropboxusercontent.com/u/168798070/BasicsofFRCCommands.pdf)
