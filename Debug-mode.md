@@ -19,6 +19,14 @@ This helps you learn more about many things, including exceptions.  You might al
 
 There are a bunch of buttons in the upper left-ish region that you can use to interact with your program when it's paused. You can hit "play" to keep running from there (and the program do its normal thing, at least until it hits another breakpoint).  The play looks like: ![Play](https://github.com/GirlsOfSteelRobotics/GitPlaytime/blob/master/LearningGit/play.png)
 
-You can "step over", which means just execute this one line of code and stop at the next line to execute.  You can "step into", which means to enter the functions being called on a line.  You can "step return" which, if you're in a function you've stepped into, executes the function until it finishes and then stops again at the next line after the function has returned.
+Terminate is right next to play. It looks like a stop button: ![Stop](https://github.com/GirlsOfSteelRobotics/GitPlaytime/blob/master/LearningGit/stop.png)
+
+You can "step over", which means just execute this one line of code and stop at the next line to execute in this method (or the one that called it, if you're at the end). Its button looks like: ![Step over.](https://github.com/GirlsOfSteelRobotics/GitPlaytime/blob/master/LearningGit/step-over.png)
+
+You can "step into", which means to enter the functions being called on a line: ![Step into](https://github.com/GirlsOfSteelRobotics/GitPlaytime/blob/master/LearningGit/step-into.png)
+
+You can "step return" which, if you're in a function you've stepped into, executes the function until it finishes and then stops again at the next line after the function has returned.  I don't have a good picture for it right now, I'll work on that.  ;-)
+
+## Example use of the debugger
 
 For example, the robot was failing to initialize with a really  (like the example we saw where the Robot failed to load and we didn't know why---by looking at the exception variable in more detail in debug mode, we saw that it corresponded to a problem with the channel setup).  
