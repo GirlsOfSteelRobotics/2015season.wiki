@@ -10,15 +10,15 @@ Joseph Jackson
  * <http://windows.github.com/>
 
 1. Install Eclipse according to FRC directions
- * Follow these directions for installing Java, Eclipse, and the FRC plug-ins
+ * Follow these directions for installing Java, Eclipse, and the FRC plug-ins:  
 	https://wpilib.screenstepslive.com/s/4485/m/13809/l/145002-installing-eclipse-c-java
 
 1. Install extra GitHub support in Eclipse
  1. Help > Install New Software…
  1. In the "Work with:" pop-up, select "Luna - http://download.eclipse.org/releases/luna"
- 1. In the filter text box, enter "github"
- 1. That should reveal a single package. Check the box in front of:
-    Eclipse GitHub integration with task focused interface
+ 1. In the filter text box, enter "github" and press return
+ 1. That should reveal a single package. Check the box in front of:  
+   Eclipse GitHub integration with task focused interface
  1. Press Next a few times and then Finish to complete the installation
  1. When prompted, restart Eclipse to enable the new software
 
@@ -50,55 +50,34 @@ Joseph Jackson
  1. A list of projects appears. Make sure they're all selected.
  1. Click Finish
 
-The above process created a "git" folder in your home directory, with a "2015season" folder under it. Each of the projects that were imported exist as a folder under the "2015season" folder.
+ The above process created a "git" folder in your home directory, with a "2015season" folder under it. Each of the projects that were imported exist as a folder under the "2015season" folder.
 
-## [OUT OF DATE] Enable access to Javadocs
-1. Old docs: <http://wpilib.screenstepslive.com/s/3120/m/7885/l/94594-accessing-and-using-the-javadocs>
-1. WPI now has an official location to host the JavaDocs: <http://first.wpi.edu/FRC/roborio/release/docs/java/>
-1. Still need to clean up this section with specific instructions
+1. Fix build path errors
 
-# Fix any Build Path Errors
+  The project imported in the step above all show build errors. To fix this issue, create a temporary project based on the WPIlib templates. The process of creating a new project will define a set of build variables needed by all robot projects. Once created, the temporary project can be removed.
 
-You might get a warning for each project saying that "the project cannot be built until build path errors are corrected." The specific error, shown further down, is that the "networktables" and "wpilib" classpath variables weren't set. Follow these steps to define them which will fix all the build errors.
+ 1. Create a temporary FRC Java project
+    1. From the File menu, choose New...
+    1. In the submenu, choose Project (NOT Java Project!)
+    1. Open WPILib Robot Java Development
+    1. Select Example Robot Java Project
+    1. Click Next >
+    1. The Select Example Project to Create wizard opens
+    1. Choose GearsBot, click Next >
+    1. Enter the Project Name "temp"
+    1. Click Finish
+    1. All (or at least most) of the errors should disappear after a minute
+ 1. Now delete the "temp" project:
+    1. Right-click on "temp" 
+    1. Select Delete from the pop-up menu
+    1. IMPORTANT: enable the "Delete project contents on disk" option to clean up the unneeded files
+    1. Click OK
 
-1. Under the Eclipse or Windows menu, choose Preferences...
-1. Open Java > Build Path > Classpath Variables
-1. Click the New button
-1. Enter "networktables" as the name
-1. Click Folder... and navigate to this directory under your home directory:
-   wpilib/java/current/lib
-1. Click the New button
-1. Enter "wpilib" as the name
-1. Click Folder... and navigate to the same directory as above
-1. Click OK to close the dialog
-1. Eclipse will offer to rebuild all the projects with the new settings in place. Let it do so.
+1. Add a bookmark for the Javadocs
 
-Another possible error is: 
-`AnalogInput cannot be resolved to a type
-Command cannot be resolved to a type`
+   The WPI library (WPIlib) comes with documentation for every class and method. The details can be a little thin in some places, but it's generally a great thing to have available. The Eclipse environment is already set up to enable access to the Javadocs for the library. (The older Netbeans environment required manual steps.)
 
-1. Create a temporary FRC Java project to reset the environment and fix all projects
- 1. From the File menu, choose New…
- 1. In the submenu, choose Project (NOT Java Project!)
- 1. Open WPILib Robot Java Development
- 1. Select Example Robot Java Project
- 1. Click Next >
- 1. The Select Example Project to Create wizard opens
- 1. Choose GearsBot, click Next >
- 1. Enter the Project Name "temp"
- 1. Click Finish
- 1. All the errors should disappear after a minute
-1. Now delete the "temp" project:
- 1. Right-click on "temp" 
- 1. Select Delete from the pop-up menu
- 1. IMPORTANT: enable the "Delete project contents on disk" option to clean up the unneeded files
- 1. Click OK
+   To access the documentation, hover over a class or method name and the details will appear in a yellow box. Move toward the bottom and click on the "@" icon to show the documentation in a Javadoc tab in the bottom pane of Eclipse. 
 
-## Move this to a procedural document:
-
-1. When you complete a set of changes and want to share them with the team:
- 1. Switch to the Git perspective in the upper right of the Eclipse window
- 1. Click on the Git Staging tab
- 1. Drag the files that are related to your change from Unstaged to Staged area
- 1. Enter a meaningful description in the Commit Message area
- 1. Use "Commit and Push" to commit the changes locally and also send them up to GitHub
+   The Javadocs are also published by WPI at the following URL for access via a web browser. I'd recommend adding it as a bookmark now so you have it handy:  
+   <http://first.wpi.edu/FRC/roborio/release/docs/java/>
